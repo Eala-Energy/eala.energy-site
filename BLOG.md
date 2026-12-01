@@ -73,9 +73,44 @@ Unknown fields and the string `TODO` anywhere in a post are errors, so unfinishe
 ### Supported Markdown
 
 Paragraphs, `##`–`######` headings, **bold**, *italic*, `code`, links `[text](url)`, autolinks
-`<https://...>`, numbered source markers `[[1]](url)`, images `![alt](/path.png)`, one-level `-` and `1.` lists, `>` quotes, fenced code
+`<https://...>`, numbered source markers `[[1]](url)`, images `![alt](/path.png)`, videos (see below), one-level `-` and `1.` lists, `>` quotes, fenced code
 blocks, `---` rules and simple pipe tables. Not supported: raw HTML (shown as text), nested lists,
 footnotes, URLs that contain parentheses. Put images in `blog/img/` and always write alt text.
+
+### Videos
+
+Videos are MP4 files in the repository, embedded on a line of their own anywhere in the body:
+
+```markdown
+![Caption shown under the video and read by screen readers](/blog/video/<name>.mp4)
+```
+
+Each video is three files in `blog/video/` with the same lowercase latin name:
+
+| File | |
+|---|---|
+| `<name>.mp4` | required: H.264 + AAC, "fast start", at most 30 MB |
+| `<name>.jpg` | required: the poster shown before play; it also sets the player's size |
+| `<name>.vtt` | optional: English captions (WebVTT); shown by default when present |
+
+Prepare any source file (iPhone `.mov`, screen recording, export from an editor) with:
+
+```bash
+ffmpeg -i source.mov -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p \
+  -vf "scale='min(1280,iw)':-2" -c:a aac -b:a 96k -movflags +faststart blog/video/<name>.mp4
+ffmpeg -ss 1 -i blog/video/<name>.mp4 -frames:v 1 -q:v 3 blog/video/<name>.jpg   # poster: frame at 1 s
+```
+
+At these settings a minute of talking head or slides comes to roughly 5–15 MB. If a video is
+over 30 MB, raise `-crf` (28–30) or shorten it. Keep videos short (a few minutes at most): every
+file stays in the repository history for good, even after the post is deleted. The build checks
+the codec, the fast-start layout, the size, the poster and the caption, and stops with an error
+naming the problem. A video **without a sound track** plays like an animated picture:
+muted, on a loop, starting when it scrolls into view (not for readers who ask their system for
+reduced motion; they get the play button). Drop the audio with `-an` instead of `-c:a aac -b:a 96k`
+when a clip is meant to be silent. A video **with sound** waits for the reader to press play. Neither loads
+anything before it is needed (`preload="none"`), and
+the post's structured data gets a `VideoObject` for search engines.
 
 Do not add front matter (`---` at the top) or `{{ }}` / `{% %}` to any HTML file: Jekyll would
 start processing it. The generated pages never contain them.

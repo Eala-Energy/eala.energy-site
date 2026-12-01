@@ -35,3 +35,5 @@ Cite every source as a link: [Source name, year](https://example.org/report).
 | Example | 1 |
 
 ![Describe the image for screen readers](/blog/img/example.png)
+
+![Caption under the video (MP4 on its own line, see BLOG.md "Videos")](/blog/video/example.mp4)

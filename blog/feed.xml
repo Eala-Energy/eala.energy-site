@@ -6,8 +6,19 @@
     <link>https://eala.energy/blog/</link>
     <description>Insights from eala energy on distributed AI compute, curtailed renewable power and the energy-resilience layer.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eala.energy/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When the cable sits idle</title>
+      <link>https://eala.energy/blog/when-the-cable-sits-idle/</link>
+      <guid isPermaLink="true">https://eala.energy/blog/when-the-cable-sits-idle/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Dutch battery will share a solar park's existing grid connection. Behind a Scottish constraint, the idle cable may be worth more to on-site demand.</description>
+      <category>grid-connections</category>
+      <category>curtailment</category>
+      <category>scotland</category>
+      <category>ai-compute</category>
+    </item>
     <item>
       <title>Twelve zones, and where the surplus goes</title>
       <link>https://eala.energy/blog/twelve-zones-and-where-the-surplus-goes/</link>
