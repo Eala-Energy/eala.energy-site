@@ -6,8 +6,20 @@
     <link>https://eala.energy/blog/</link>
     <description>Insights from eala energy on distributed AI compute, curtailed renewable power and the energy-resilience layer.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eala.energy/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Who else is at the coal station</title>
+      <link>https://eala.energy/blog/who-else-is-at-the-coal-station/</link>
+      <guid isPermaLink="true">https://eala.energy/blog/who-else-is-at-the-coal-station/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Batteries and data centres are competing for the grid connections of Britain's old coal stations. Flexible AI workloads may belong nearer Scottish wind.</description>
+      <category>grid-connections</category>
+      <category>data-centres</category>
+      <category>curtailment</category>
+      <category>scotland</category>
+      <category>ai-compute</category>
+    </item>
     <item>
       <title>When the cable sits idle</title>
       <link>https://eala.energy/blog/when-the-cable-sits-idle/</link>
