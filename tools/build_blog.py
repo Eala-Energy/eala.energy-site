@@ -758,7 +758,7 @@ def render_post(p):
          **({'discussionUrl': p['linkedin_url']} if p.get('linkedin_url') else {}),
          **({'video': [{'@type': 'VideoObject', 'name': v['caption'], 'description': v['caption'],
                         'contentUrl': SITE + url, 'thumbnailUrl': SITE + v['poster'],
-                        'uploadDate': p['date'].isoformat(), 'duration': iso_duration(v['duration'])}
+                        'uploadDate': p['date'].isoformat() + 'T00:00:00+00:00', 'duration': iso_duration(v['duration'])}
                        for url, v in p['videos'].items()]} if p['videos'] else {})},
         ORG_NODE]}
     extra = (f'  <meta property="article:published_time" content="{p["date"]}" />\n'
