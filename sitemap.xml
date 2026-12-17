@@ -14,9 +14,15 @@
   </url>
   <url>
     <loc>https://eala.energy/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eala.energy/blog/a-guaranteed-share-of-the-fleet/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://eala.energy/blog/who-else-is-at-the-coal-station/</loc>

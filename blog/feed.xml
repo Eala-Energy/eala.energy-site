@@ -6,8 +6,20 @@
     <link>https://eala.energy/blog/</link>
     <description>Insights from eala energy on distributed AI compute, curtailed renewable power and the energy-resilience layer.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eala.energy/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A guaranteed share of the fleet</title>
+      <link>https://eala.energy/blog/a-guaranteed-share-of-the-fleet/</link>
+      <guid isPermaLink="true">https://eala.energy/blog/a-guaranteed-share-of-the-fleet/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Uniper bought 96 MW of flexibility without naming a battery. Could small AI compute sites beside Scottish wind farms be sold the same way?</description>
+      <category>ai-compute</category>
+      <category>flexibility</category>
+      <category>curtailment</category>
+      <category>financing</category>
+      <category>scotland</category>
+    </item>
     <item>
       <title>Who else is at the coal station</title>
       <link>https://eala.energy/blog/who-else-is-at-the-coal-station/</link>
