@@ -6,8 +6,20 @@
     <link>https://eala.energy/blog/</link>
     <description>Insights from eala energy on distributed AI compute, curtailed renewable power and the energy-resilience layer.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eala.energy/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A timetable for the wind</title>
+      <link>https://eala.energy/blog/a-timetable-for-the-wind/</link>
+      <guid isPermaLink="true">https://eala.energy/blog/a-timetable-for-the-wind/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A west London train knows when it will next need power. AI compute beside a Scottish wind farm doesn't, so ask first how long each job can wait.</description>
+      <category>ai-compute</category>
+      <category>curtailment</category>
+      <category>flexibility</category>
+      <category>energy-storage</category>
+      <category>scotland</category>
+    </item>
     <item>
       <title>A guaranteed share of the fleet</title>
       <link>https://eala.energy/blog/a-guaranteed-share-of-the-fleet/</link>
