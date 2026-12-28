@@ -29,7 +29,7 @@ Imagine twenty small compute sites alongside wind farms whose output is regularl
 
 “Until the wind drops on all twenty.”
 
-Quite. The average correlation between the outputs of British offshore wind farms is about 67%, rising to as much as 90% within a 100 km square [[7]](https://thundersaidenergy.com/downloads/inter-correlations-between-offshore-wind-farms/). On a still day, twenty sites in the Highlands behave much more like one. My 70 MW allowed for breakdowns, not the weather.
+Quite. The average correlation between the outputs of British offshore wind farms is about 67%, rising to as much as 90% within a 100 km square [[7]](https://thundersaidenergy.com/downloads/inter-correlations-between-offshore-wind-farms/). On a still day, twenty sites in the Highlands are likely to behave much more like one. My 70 MW allowed for breakdowns, not the weather.
 
 There’s a further limit on how readily you can move the work around. An inference request can only go to a site that already has the right model loaded.
 
