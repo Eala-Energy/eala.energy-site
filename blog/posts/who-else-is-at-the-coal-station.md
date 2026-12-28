@@ -6,6 +6,9 @@ updated: 2026-12-10
 slug: who-else-is-at-the-coal-station
 tags: [grid-connections, data-centres, curtailment, scotland, ai-compute]
 linkedin_url: https://www.linkedin.com/posts/sergey-korovin-43b4b72_energystorage-datacentres-curtailment-ugcPost-7536768561025810432-rF2J
+image: /blog/img/who-else-is-at-the-coal-station.jpg
+image_alt: "Illustrated night map of Great Britain: cool blue points across the Scottish Highlands, a dense orange grid further south, and a bright line down the east coast linking the two"
+image_on_page: no
 ---
 
 ![Two geographies: Scottish wind in the north, the grid built around coal and industry in the south, and the subsea link between them. Concept illustration, 12 seconds, no sound](/blog/video/who-else-is-at-the-coal-station.mp4)

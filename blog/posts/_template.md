@@ -11,6 +11,7 @@ tags: [curtailment, ai-compute]
 # linkedin_url: https://www.linkedin.com/posts/eala-energy_...
 # image: /blog/img/article-title-in-latin-letters.jpg   # cover + social preview, at least 1200 px wide
 # image_alt: "What the picture shows, for screen readers"  # required when image is set
+# image_on_page: no   # link preview only, no cover on the page
 ---
 
 The opening paragraph. The title above is the page's only H1, so sections start at `##`.
