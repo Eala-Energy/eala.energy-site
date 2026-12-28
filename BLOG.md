@@ -32,6 +32,7 @@ linkedin_url: https://www.linkedin.com/posts/...   # optional
 image: /blog/img/title-in-latin-letters.jpg        # optional, defaults to /preview.png
 image_alt: "What the picture shows"                # required when image is set
 image_caption: Illustration                        # optional, shown under the cover
+image_on_page: no                                  # optional, use the image for link previews only
 ---
 ```
 
@@ -48,6 +49,7 @@ The build stops with an error (and writes nothing) if any rule below is broken.
 | `image` | optional, a file in `blog/img/` (path starting with `/`) or an `https://` URL; the file must exist. Shown as the cover and used as the LinkedIn/search preview |
 | `image_alt` | required when `image` is set: what the picture shows, for screen readers |
 | `image_caption` | optional, needs `image`: a short line under the cover. Use `Illustration` for generated or drawn covers, so no one reads them as photos of eala sites |
+| `image_on_page` | optional, `yes` (default) or `no`, needs `image`. `no` keeps the image as the LinkedIn/search preview but shows no cover: use it when the post opens with a video that looks the same |
 
 **Cover images:** put them in `blog/img/` and name them after the slug: `blog/img/<slug>.jpg`.
 Use JPEG or PNG, at least 1200 px wide, about 1.9:1 to 16:9 (LinkedIn crops to 1.91:1), and
