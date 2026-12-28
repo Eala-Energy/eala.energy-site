@@ -6,11 +6,14 @@ updated: 2026-12-01
 slug: when-the-cable-sits-idle
 tags: [grid-connections, curtailment, scotland, ai-compute]
 linkedin_url: https://www.linkedin.com/posts/eala-energy_energystorage-bess-gridconnections-activity-7533498483941773313-nvIo
+image: /blog/img/when-the-cable-sits-idle.jpg
+image_alt: "A small fenced compound of white containers on a Scottish moor beside a wind turbine, joined to it by a glowing blue cable, with more turbines on the hills behind"
+image_caption: Illustration
 ---
 
 ![When your cable sits idle, why? Concept illustration, 15 seconds, no sound](/blog/video/when-the-cable-sits-idle.mp4)
 
-Mark's verdict on the Dutch deal this week was brisk: "Forty megawatts. Hardly worth a headline."
+Mark's verdict on the Dutch deal last week was brisk: "Forty megawatts. Hardly worth a headline."
 
 I'd read it differently. Blue Elephant Energy has acquired a 95% stake in a 40 MW / 160 MWh battery to be built within the existing Zuidvelde solar park in Drenthe. Under a cable-pooling agreement, the battery will share the park's grid connection. Construction is scheduled to begin in early 2027, with commissioning due in the third quarter. [[1]](https://www.energyglobal.com/energy-storage/27112026/blue-elephant-energy-enters-dutch-battery-market-with-bess-zuidvelde/)
 
