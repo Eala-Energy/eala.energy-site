@@ -6,8 +6,20 @@
     <link>https://eala.energy/blog/</link>
     <description>Insights from eala energy on distributed AI compute, curtailed renewable power and the energy-resilience layer.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eala.energy/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From teatime until after midnight</title>
+      <link>https://eala.energy/blog/from-teatime-until-after-midnight/</link>
+      <guid isPermaLink="true">https://eala.energy/blog/from-teatime-until-after-midnight/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We ask how many hours a battery lasts. Soon we'll ask data centres how long they can stay off the grid, and which customers have agreed to wait.</description>
+      <category>ai-compute</category>
+      <category>data-centres</category>
+      <category>flexibility</category>
+      <category>capacity-market</category>
+      <category>energy-storage</category>
+    </item>
     <item>
       <title>A timetable for the wind</title>
       <link>https://eala.energy/blog/a-timetable-for-the-wind/</link>
